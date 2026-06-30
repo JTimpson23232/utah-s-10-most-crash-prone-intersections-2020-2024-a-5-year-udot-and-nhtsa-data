@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jtimpson23232.github.io/utah-s-10-most-crash-prone-intersections-2020-2024-a-5-year-udot-and-nhtsa-data/sitemap.xml
